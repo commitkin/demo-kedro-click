@@ -1,0 +1,90 @@
+Local control in a separate network-disabled Docker container
+Consumer commit 731366d892fdec326f217730944dcc6ccff985a5 (commitkin/demo-kedro-click)
+Kedro 0c01507b41c8350fd3b794f092e2d59184322275 with only cli.py and utils.py
+from c3233c80ca15f659a87e7b85ef7fd1c30aaa8d70 under kedro/framework/cli/.
+Click fc518e41218b447e875fe27244ae692c269bcb77 built with flit-core 3.12.0.
+Input file mtimes normalized to 1788217200 for byte-reproducible artifacts.
+Image ghcr.io/astral-sh/uv@sha256:e1869b1ddae289d6aa3c76649d0b663c11cb3215371146bf7dce95c821935fea
+Commitkin runner/assets/suite.py from 6e492865d675c5aa63b88d704ddec133f966ebd8
+Command
+python -m pytest -vv --tb=short tests/framework/cli/test_cli.py::TestKedroCLI::test_kedro_run_no_project tests/framework/cli/test_registry.py::TestRegistryDescribeCommand::test_registered_pipeline_not_found
+SHA-256 of both corrected CLI modules, both unchanged test modules and the unchanged lock
+7341569921aec8885dc9c2c35ef83433f93f753e9d4bebab1451fde4186e022d  kedro/framework/cli/cli.py
+d4e1f5f8e272da30ac1a4a44252e89d688b8e9e8ad519c86d6f133cf9e56ff8d  kedro/framework/cli/utils.py
+827dcb0273b2e6c3f524a4bd6fbd4aeebbf9113aa7b27973889595aba942db7f  tests/framework/cli/test_cli.py
+6f5a55b79db38660ced9faf7a874a762da0ab4594c9f56ddd11278f608ca1600  tests/framework/cli/test_registry.py
+e3efffd1a9b6bad051ab7c13aa9c7d3ffeebf3340ce7edc426e16d51b00afe3d  requirements.txt
+Runner output from installation through test completion
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/arrow-1.4.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/attrs-26.1.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/binaryornot-0.6.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/build-1.6.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/certifi-2026.11.20-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Processing /opt/commitkin/wheels/charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (from -r /tmp/commitkin-pins.txt (line 6))
+Processing /opt/commitkin/wheels/click-8.5.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 7))
+Processing /opt/commitkin/wheels/cookiecutter-2.7.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 8))
+Processing /opt/commitkin/wheels/dynaconf-3.3.5-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 9))
+Processing /opt/commitkin/wheels/flit_core-3.12.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 10))
+Processing /opt/commitkin/wheels/fsspec-2026.9.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 11))
+Processing /opt/commitkin/wheels/gitdb-4.0.12-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 12))
+Processing /opt/commitkin/wheels/gitpython-3.2.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 13))
+Processing /opt/commitkin/wheels/idna-3.22-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 14))
+Processing /opt/commitkin/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 15))
+Processing /opt/commitkin/wheels/jinja2-3.1.6-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 16))
+Processing /opt/commitkin/wheels/markdown_it_py-4.3.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 17))
+Processing /opt/commitkin/wheels/markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r /tmp/commitkin-pins.txt (line 18))
+Processing /opt/commitkin/wheels/mdurl-0.1.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 19))
+Processing /opt/commitkin/wheels/more_itertools-11.2.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 20))
+Processing /opt/commitkin/wheels/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /tmp/commitkin-pins.txt (line 21))
+Processing /opt/commitkin/wheels/omegaconf-2.4.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 22))
+Processing /opt/commitkin/wheels/packaging-26.4-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 23))
+Processing /opt/commitkin/wheels/pandas-3.1.2-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from -r /tmp/commitkin-pins.txt (line 24))
+Processing /opt/commitkin/wheels/parse-1.22.4-py2.py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 25))
+Processing /opt/commitkin/wheels/pluggy-1.7.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 26))
+Processing /opt/commitkin/wheels/pygments-2.21.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 27))
+Processing /opt/commitkin/wheels/pyproject_hooks-1.3.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 28))
+Processing /opt/commitkin/wheels/pytest-9.2.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 29))
+Processing /opt/commitkin/wheels/pytest_mock-3.17.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 30))
+Processing /opt/commitkin/wheels/python_dateutil-4.0.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 31))
+Processing /opt/commitkin/wheels/python_slugify-9.2.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 32))
+Processing /opt/commitkin/wheels/pyyaml-6.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r /tmp/commitkin-pins.txt (line 33))
+Processing /opt/commitkin/wheels/requests-2.34.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 34))
+Processing /opt/commitkin/wheels/rich-15.0.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 35))
+Processing /opt/commitkin/wheels/smmap-5.0.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 36))
+Processing /opt/commitkin/wheels/text_unidecode-1.3-py2.py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 37))
+Processing /opt/commitkin/wheels/tomli_w-1.2.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 38))
+Processing /opt/commitkin/wheels/typing_extensions-4.16.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 39))
+Processing /opt/commitkin/wheels/tzdata-2026.6-py2.py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 40))
+Processing /opt/commitkin/wheels/urllib3-2.8.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 41))
+Installing collected packages: text-unidecode, parse, urllib3, tzdata, typing-extensions, tomli-w, smmap, pyyaml, python-slugify, pyproject-hooks, pygments, pluggy, packaging, numpy, more-itertools, mdurl, markupsafe, iniconfig, idna, fsspec, flit-core, dynaconf, click, charset-normalizer, certifi, binaryornot, attrs, requests, python-dateutil, pytest, omegaconf, markdown-it-py, jinja2, gitdb, build, rich, pytest-mock, pandas, gitpython, arrow, cookiecutter
+
+Successfully installed arrow-1.4.0 attrs-26.1.0 binaryornot-0.6.0 build-1.6.1 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.0 cookiecutter-2.7.1 dynaconf-3.3.5 flit-core-3.12.0 fsspec-2026.9.0 gitdb-4.0.12 gitpython-3.2.1 idna-3.22 iniconfig-2.3.1 jinja2-3.1.6 markdown-it-py-4.3.0 markupsafe-3.0.4 mdurl-0.1.2 more-itertools-11.2.1 numpy-2.5.5 omegaconf-2.4.0 packaging-26.4 pandas-3.1.2 parse-1.22.4 pluggy-1.7.0 pygments-2.21.0 pyproject-hooks-1.3.3 pytest-9.2.0 pytest-mock-3.17.0 python-dateutil-4.0.0 python-slugify-9.2.1 pyyaml-6.0.4 requests-2.34.2 rich-15.0.0 smmap-5.0.3 text-unidecode-1.3 tomli-w-1.2.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmppgjmm2y0/click-8.5.0-py3-none-any.whl
+Installing collected packages: click
+  Attempting uninstall: click
+    Found existing installation: click 8.5.0
+    Uninstalling click-8.5.0:
+      Successfully uninstalled click-8.5.0
+Successfully installed click-8.5.0
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "9fdc50e9b3dc13a55d791dbcb501a969654d9ea46d1ebd7e2a8e6183b2506b6a", "artifact": "9fdc50e9b3dc13a55d791dbcb501a969654d9ea46d1ebd7e2a8e6183b2506b6a", "dependencies": "2bbb86617cb2a8edd7d26e7efa32d5e777f3d90c9cc6f35d072c74d93427363e"}
+COMMITKIN_TEST_START
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.2.0, pluggy-1.7.0 -- /tmp/commitkin-venv/bin/python
+cachedir: .pytest_cache
+x86_64 Python 3.14.2 Click 8.5.0 wheel sha256=9fdc50e9b3dc13a55d791dbcb501a969654d9ea46d1ebd7e2a8e6183b2506b6a
+/tmp/commitkin-venv/lib/python3.14/site-packages/click/core.py sha256=ed972428589b237cb51ffc6583072cc64282c3d072810b38c5bdbe703a5d2a15
+Kedro CLI /work/demo-kedro-click-731366d/kedro/framework/cli/cli.py
+Non-Click distributions sha256=a055652a2730603c9d0174b0e952e48dba0876efe8ab4b3ea0785cd0a34bd4b4
+requirements.txt sha256=e3efffd1a9b6bad051ab7c13aa9c7d3ffeebf3340ce7edc426e16d51b00afe3d
+rootdir: /work/demo-kedro-click-731366d
+plugins: mock-3.17.0
+collecting ... collected 2 items
+
+tests/framework/cli/test_cli.py::TestKedroCLI::test_kedro_run_no_project PASSED [ 50%]
+tests/framework/cli/test_registry.py::TestRegistryDescribeCommand::test_registered_pipeline_not_found PASSED [100%]
+
+============================== 2 passed in 0.38s ===============================
+COMMITKIN_RESULTS {"passed": 2, "failures": []}
